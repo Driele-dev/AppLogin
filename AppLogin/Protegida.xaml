@@ -3,10 +3,17 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="AppLogin.Protegida"
              Title="Protegida">
-    <VerticalStackLayout>
-        <Label 
-            Text="Welcome to .NET MAUI!"
-            VerticalOptions="Center" 
-            HorizontalOptions="Center" />
+    <VerticalStackLayout 
+        VerticalOptions="Center" 
+        Spacing="10"
+        Padding="10">
+
+        <Frame>
+            <VerticalStackLayout>
+                <Label Text="Area Protegida" FontSize="Large" HorizontalOptions="Center" />
+                <Label x:Name="lbl_boasvindas" HorizontalTextAlignment="Center" />
+                <Button Text="Deconectar" HorizontalOptions="Center" Clicked="Button_Cliked"/>
+            </VerticalStackLayout>
+        </Frame>
     </VerticalStackLayout>
 </ContentPage>
